@@ -1,5 +1,24 @@
 # Changelog
 
+## [2.10.0](https://github.com/a2aproject/a2a-go/compare/v2.9.0...v2.10.0) (2026-12-01)
+
+
+### Features
+
+* add OpenTelemetry plugin with traces ([#616](https://github.com/a2aproject/a2a-go/issues/616)) ([cac6958](https://github.com/a2aproject/a2a-go/commit/cac6958547cde518f84c982da71baded5af9d6e2))
+* keep stream open on input-required task state ([#625](https://github.com/a2aproject/a2a-go/issues/625)) ([51ce24f](https://github.com/a2aproject/a2a-go/commit/51ce24fbaeeaeb3905ea19e8066e2bcf606929d6))
+* support application/a2a-agent-card+json media type for agent cards ([#626](https://github.com/a2aproject/a2a-go/issues/626)) ([c9d77bd](https://github.com/a2aproject/a2a-go/commit/c9d77bd6a3048922fcff8dab813e2058396ee036))
+
+
+### Bug Fixes
+
+* **a2aclient:** resolve request tenant before plugins and interceptors ([#632](https://github.com/a2aproject/a2a-go/issues/632)) ([bac1f50](https://github.com/a2aproject/a2a-go/commit/bac1f504561c7ba01ffa1983694a05bec85adbe5))
+* **a2a:** omit nil initial message from submitted task history ([#651](https://github.com/a2aproject/a2a-go/issues/651)) ([cdf7f0d](https://github.com/a2aproject/a2a-go/commit/cdf7f0d23860c2b613f3e8ecd20e4a0fdae90d5e))
+* **a2aotel:** report raw transport status code in client error.type ([#633](https://github.com/a2aproject/a2a-go/issues/633)) ([200e2f9](https://github.com/a2aproject/a2a-go/commit/200e2f90436bbc2d4032e6cf82fce11b3f412cc7))
+* **a2asrv:** return activated extensions over HTTP ([#648](https://github.com/a2aproject/a2a-go/issues/648)) ([6b35fc4](https://github.com/a2aproject/a2a-go/commit/6b35fc454caaf8b92fa039eeb3a563671430f21d))
+* **a2av0:** honor configured transport endpoints ([#602](https://github.com/a2aproject/a2a-go/issues/602)) ([f36f62a](https://github.com/a2aproject/a2a-go/commit/f36f62a3af6aa1dade4570aaa53e33988e34053f))
+* **jsonrpc:** classify invalid request envelopes ([#579](https://github.com/a2aproject/a2a-go/issues/579)) ([680aa3d](https://github.com/a2aproject/a2a-go/commit/680aa3d9499a2fcdb74eaa87351cfd94e0c8752f))
+
 ## [2.9.0](https://github.com/a2aproject/a2a-go/compare/v2.8.0...v2.9.0) (2026-11-17)
 
 
